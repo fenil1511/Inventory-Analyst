@@ -1,0 +1,105 @@
+product_id,product_name,category,unit_cost,selling_price,reorder_level
+P0089,*Toothpaste Classic*,PERSONAL CARE_!,612.66,771.93,53
+P0035,Sugar 1kg Premium,@Grocery,896.63,1197.17,90
+P0079,Paint 1L Premium,Hardware,288.14,429.05,94
+P0066,Screwdriver Set Plus,Hardware,82.73,116.23,33
+P0006,USB C@bl3 Plus,ELECTRONICS	,518.28,₹725.91,89
+P0007,USB Cable Premium,  Electronics $$,394.98,516.33,55
+P0016,Extension Board Eco,Electronics,197.29,231.69,49
+P0090,  Toothpaste Plus##,Personal Care,374.33,518.48,58
+P0079,Paint 1L Premium,Hardware,288.14,429.05,94
+P0024,Basmati Rice 5kg Eco	,Grocery,,266.24,-60
+P0048,Ball Pen Pack Eco,Stationery,853.85,1007.52,82
+P0098,Hair Oil Plus,Personal  Care,36.81,52.86,58
+P0093,@Face Wash Classic,P3rson@l C@r3,896.6,1054.08,47
+P0041,Notebook Classic,Stationery##,823.99,1198.64,58
+P0080,Paint 1L Eco,Hardware  ,670.09,784.9,60
+P0010,Power Bank Plus,Electronics,217.32,307.99,33
+P0077,Paint 1L Classic,Hardware,398.02,591.08,91
+P0083,Soap Pack Premium,Personal Care,865.88,1020.04,43
+P0058,marker set plus??,Stationery,36.26,50.68,27
+P0078,Paint 1L Plus,Hardware,605.83,799.9,44
+P0026,Toor Dal 1kg Plus,Grocery,792.44,998.58,83
+P0051,A4 Paper Ream Premium,Stationery,853.76,1031.17,87
+P0018,Earphones Plus,Electronics,783.84,1005.7,78
+P0056,Stapler Eco,Stationery,245.68,288.04,22
+P0046,Ball Pen Pack Plus,Stationery,838.32,1221.9,59
+P0086,Shampoo 200ml Plus##,Personal Care,244.21,331.66,99
+P0087,Shampoo 200ml Premium,Personal Care,,139.84,92
+P0076,Door Lock Eco,  Hardware $$,836.07,1191.23,56
+P0013,Extension Board Classic,Electronics  ,496.52,740.11,68
+P0009,@Power Bank Classic,El3ctronics,637.38,808.89,39
+P0088,Shampoo 200ml Eco,  Personal Care,484.82,716.15,46
+P0005,USB Cable Classic,Electronics,220.22,292.2,23
+P0085,Shampoo 200ml Classic,Personal Care,381.28,564.13,92
+P0084,Soap Pack Eco,Personal Care##,89.61,105.18,50
+P0054,@stapler plus,Stationery,650.27,838.62,67
+P0031,Sunflower Oil 1L Premium,Grocery,897.67,1075.78,83
+P0014,Extension Board Plus,Electronics,98.56,123.46,100
+P0032,Sunflower Oil 1L Eco,Grocery	,109.09,₹127.25,34
+P0043,Notebook Premium,@Stationery,162.97,₹230.91,89
+P0012,Pow3r B@nk Eco,Electronics  ,555.24,795.38,78
+P0062,H@mm3r Plus,Hardware,531.3,656.18,80
+P0072,PVC Pipe Eco,H@rdw@r3,,1287.05,50
+P0033,Sugar 1kg Classic,Grocery,162.97,₹196.54,74
+P0091,Toothpaste Premium,Personal Care,427.79,631.06,29
+P0017,earphones classic,Electronics,702.57,1050.22,49
+P0028,  Toor Dal 1kg Eco,Grocery,154.3,184.99,91
+P0036,Sugar 1kg Eco	,*Grocery*,778.88,898.84,34
+P0037,  Tea 500g Classic,Grocery,623.09,833.66,54
+P0074,Door Lock Plus,Hardware,782.25,1146.67,41
+P0095,Face Wash Premium_!,Personal Care,796.35,1160.87,-67
+P0068,Screwdriver Set Eco,hardware,151.96,184.51,-79
+P0081,Soap Pack Classic,Personal Care,79.73,107.99,84
+P0069,PVC Pipe Classic  ,Hardware,247.33,364.35,76
+P0038,Tea 500g Plus,Grocery,698.68,886.67,57
+P0047,Ball Pen Pack Premium_!,Stationery,238.32,₹294.16,92
+P0060,Marker Set Eco??,Stationery,91.65,113.03,82
+P0097,Hair Oil Classic,Personal  Care,,875.85,87
+P0059,Marker Set Premium,Stationery,229.18,336.18,62
+P0027,Toor Dal 1kg Premium,Grocery,374.2,550.11,78
+P0071,PVC Pipe Premium,Hardware,,111,-21
+P0053,Stapler Classic,Stationery,838.15,1185.43,45
+P0019,Earphones  Premium,Electronics  ,583.05,744.96,67
+P0096,Face Wash Eco,  Personal Care,277.94,362.26,89
+P0065,screwdriver set classic,Hardware,436.31,613.09,32
+P0100,*  Hair Oil Eco*,Personal Care,260.09,380.1,90
+P0055,Stapler Premium,@  Stationery,411.15,547.3,35
+P0029,Sunflower Oil 1L Classic##,Grocery,498.91,704.19,74
+P0094,Face Wash Plus,Personal Care,470.12,562.43,64
+P0050,A4 Paper Ream Plus,Stationery,696.28,832.01,80
+P0092,Toothpaste Eco,Personal Care,38.1,52.1,92
+P0038,Tea 500g Plus,Grocery,698.68,886.67,57
+P0049,A4 Paper Ream Classic,Stationery,739.94,1104.21,88
+P0034,Sugar 1kg Plus,Grocery,548.88,705.13,96
+P0044,Notebook Eco,@Stationery,859.54,"₹1,265.98",20
+P0008,*USB Cable Eco*,Electronics,734.2,846,40
+P0063,Hammer Premium,Hardware,732.52,891.22,32
+P0092,Toothpaste Eco,Personal Care,38.1,52.1,92
+P0030,Sunflower Oil 1L Plus##,  Grocery,811.11,"₹1,046.16",48
+P0070,PVC Pipe Plus,HARDWARE??,732.98,1062.52,32
+P0052,A4 Paper Ream Eco,Stationery##,789.02,1024.23,47
+P0002,LED Bulb Plus,Electronics,243.06,291.39,33
+P0061,Hammer Classic  ,Hardware_!,216.39,258.87,93
+P0064,Hammer Eco	,Hardware,603.31,768.62,72
+P0003,LED Bulb Premium,Electronics,618.73,904.75,31
+P0067,SCREWDRIVER SET PREMIUM,Hardware,246.33,299.68,77
+P0023,Basmati Rice 5kg Premium,Grocery,221.07,279.32,27
+P0082,Soap Pack Plus,Personal Care,829.87,1108.62,27
+P0027,Toor Dal 1kg Premium,Grocery,374.2,550.11,78
+P0015,Extension Board Premium,electronics,568.11,824.67,93
+P0040,Tea 500g Eco,Grocery,875.54,1240.37,84
+P0045,  Ball Pen Pack Classic,Stationery,551.08,727.98,34
+P0021,Basmati Rice 5kg Classic,Grocery,559.94,677.47,51
+P0039,TEA 500G PREMIUM,GROCERY,408.25,534.32,53
+P0099,hair oil premium??,Personal Care,840.63,997.2,37
+P0011,Power Bank Premium,  Electronics $$,110.69,131.04,64
+P0042,Notebook Plus,Stationery,762.25,1012.03,45
+P0075,Door Lock Premium,Hardware,359.71,537.72,53
+P0020,Earphones Eco,Electronics,339.09,469.49,29
+P0022,Basmati Rice 5kg Plus,*Grocery*,172.16,220.85,91
+P0001,*LED Bulb Classic*,Electronics,586.3,679.38,55
+P0073,Door Lock Classic??,hardware,174.69,230.59,47
+P0057,Marker Set Classic,Stationery,541.83,666.74,48
+P0004,@LED Bulb Eco,Electronics,543.73,₹631.34,31
+P0025,Toor Dal 1kg Classic##,Grocery,379.01,444.64,92
