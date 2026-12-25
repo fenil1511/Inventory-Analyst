@@ -1,0 +1,44 @@
+supplier_id,supplier_name,city,state,lead_time_days,rating,phone
+S031,Apex Distributors,Jaipur,Rajasthan,11,,9877750178
+S018,Bharat Distributors,Chennai,Tamil Nadu,3,4.9,
+S027,Ganesh Supplies,Chennai,Tamil Nadu,12,3.9,9861536717
+S026,Om Traders,Surat,Gujarat,5,5.0,9892043803
+S007,Sai Traders,Bengaluru,Karnataka,5,,9899514287
+S010,Royal Enterprises,Delhi,Delhi,4,4.5,9824508349
+S005,Shree Traders,Ahmedabad,Gujarat,365,4.8,9883227889
+S032,Royal Supplies,Mumbai,Maharashtra,13,4.7,9870407340
+S039,National Supplies,Chennai,Tamil Nadu,10,4.4,
+S017,National Traders,Madras,Tamil Nadu,2,3.8,9882269803
+S016,Sai Supplies,Ahmedabad,Gujarat,8,4.7,9835511941
+S029,Ganesh Supplies,Pune,Maharashtra,4,4.5,9879519112
+S012,Sai Distributors,Pune,Maharashtra,5,2.6,9835921441
+S019,Sai Traders,Delhi,Delhi,10,3.3,
+S035,National Distributors,Bengaluru,Karnataka,10,2.7,9830244148
+S014,Sai Supplies,Bengaluru,Karnataka,365,2.8,9845059710
+S034,Bharat Distributors,Jaipur,Rajasthan,3,4.3,9841473195
+S028,Apex Supplies,Pune,Maharashtra,4,4.1,9810744212
+S040,Bharat Supplies,Pune,Maharashtra,6,3.6,9813895645
+S006,Shree Distributors,Mumbai,Maharashtra,8,2.8,
+S037,Royal Distributors,Jaipur,Rajasthan,8,2.7,9866390708
+S002,Bharat Distributors,Jaipur,Rajasthan,6,4.8,9816818112
+S024,Apex Enterprises,Ahmedabad,Gujarat,6,3.8,9894951883
+S003,Ganesh Supplies,Delhi,Delhi,2,,9827558317
+S023,Sai Supplies,Jaipur,Rajasthan,9,4.2,9878608612
+S018,Bharat Distributors,Chennai,Tamil Nadu,3,4.9,
+S038,Royal Traders,Chennai,Tamil Nadu,9,2.5,9857212267
+S015,Om Distributors,Surat,Gujarat,3,4.0,
+S008,Ganesh Distributors,Chennai,Tamil Nadu,11,4.4,
+S030,Apex Traders,Pune,Maharashtra,15,2.8,9827896471
+S013,Royal Distributors,Delhi,Delhi,15,2.7,9847463522
+S021,Royal Enterprises,Delhi,Delhi,8,3.9,9810054484
+S033,National Enterprises,Delhi,Delhi,14,4.4,9875041510
+S038,Royal Traders,Chennai,Tamil Nadu,9,2.5,9857212267
+S036,Bharat Supplies,Mumbai,Maharashtra,13,3.0,9865682626
+S011,Royal Traders,Jaipur,Rajasthan,5,3.0,9871780854
+S020,Sai Supplies,Delhi,Delhi,10,2.8,9866431351
+S022,National Distributors,Pune,Maharashtra,8,4.5,9891424737
+S001,Om Distributors,Delhi,Delhi,11,3.0,9856020613
+S009,Om Enterprises,Chennai,Tamil Nadu,2,,9854585178
+S004,National Enterprises,Jaipur,Rajasthan,10,4.3,9885283645
+S025,Sai Traders,Pune,Maharashtra,12,3.3,
+S035,National Distributors,Bengaluru,Karnataka,10,2.7,9830244148

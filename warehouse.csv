@@ -1,0 +1,7 @@
+warehouse_id,warehouse_name,city,state,capacity_units
+W01,Surat Warehouse,Surat,Gujarat,11000
+W02,Ahmedabad Warehouse,Ahmedabad,Gujarat,10000
+W03,Mumbai Warehouse,Mumbai,Maharashtra,15500
+W04,Pune Warehouse,Pune,Maharashtra,15500
+W05,Delhi Warehouse,Delhi,Delhi,17500
+W06,Bengaluru Warehouse,Bengaluru,Karnataka,11000

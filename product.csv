@@ -1,0 +1,101 @@
+product_id,product_name,category,unit_cost,selling_price,reorder_level
+P0089,Toothpasteclassic,Personal Care,612.66,771.93,53
+P0035,Sugar1Kgpremium,Grocery,896.63,1197.17,90
+P0066,Screwdriversetplus,Hardware,82.73,116.23,33
+P0006,Usbcbl3Plus,Electronics,518.28,725.91,89
+P0007,Usbcablepremium,Electronics,394.98,516.33,55
+P0016,Extensionboardeco,Electronics,197.29,231.69,49
+P0090,Toothpasteplus,Personal Care,374.33,518.48,58
+P0079,Paint1Lpremium,Hardware,288.14,429.05,94
+P0024,Basmatirice5Kgeco,Grocery,,266.24,-60
+P0048,Ballpenpackeco,Stationery,853.85,1007.52,82
+P0098,Hairoilplus,Personal Care,36.81,52.86,58
+P0093,Facewashclassic,Personal Care,896.6,1054.08,47
+P0041,Notebookclassic,Stationery,823.99,1198.64,58
+P0080,Paint1Leco,Hardware,670.09,784.9,60
+P0010,Powerbankplus,Electronics,217.32,307.99,33
+P0077,Paint1Lclassic,Hardware,398.02,591.08,91
+P0083,Soappackpremium,Personal Care,865.88,1020.04,43
+P0058,Markersetplus,Stationery,36.26,50.68,27
+P0078,Paint1Lplus,Hardware,605.83,799.9,44
+P0026,Toordal1Kgplus,Grocery,792.44,998.58,83
+P0051,A4Paperreampremium,Stationery,853.76,1031.17,87
+P0018,Earphonesplus,Electronics,783.84,1005.7,78
+P0056,Staplereco,Stationery,245.68,288.04,22
+P0046,Ballpenpackplus,Stationery,838.32,1221.9,59
+P0086,Shampoo200Mlplus,Personal Care,244.21,331.66,99
+P0087,Shampoo200Mlpremium,Personal Care,,139.84,92
+P0076,Doorlockeco,Hardware,836.07,1191.23,56
+P0013,Extensionboardclassic,Electronics,496.52,740.11,68
+P0009,Powerbankclassic,Electronics,637.38,808.89,39
+P0088,Shampoo200Mleco,Personal Care,484.82,716.15,46
+P0005,Usbcableclassic,Electronics,220.22,292.2,23
+P0085,Shampoo200Mlclassic,Personal Care,381.28,564.13,92
+P0084,Soappackeco,Personal Care,89.61,105.18,50
+P0054,Staplerplus,Stationery,650.27,838.62,67
+P0031,Sunfloweroil1Lpremium,Grocery,897.67,1075.78,83
+P0014,Extensionboardplus,Electronics,98.56,123.46,100
+P0032,Sunfloweroil1Leco,Grocery,109.09,127.25,34
+P0043,Notebookpremium,Stationery,162.97,230.91,89
+P0012,Pow3Rbnkeco,Electronics,555.24,795.38,78
+P0062,Hmm3Rplus,Hardware,531.3,656.18,80
+P0072,Pvcpipeeco,Hardware,,1287.05,50
+P0033,Sugar1Kgclassic,Grocery,162.97,196.54,74
+P0091,Toothpastepremium,Personal Care,427.79,631.06,29
+P0017,Earphonesclassic,Electronics,702.57,1050.22,49
+P0028,Toordal1Kgeco,Grocery,154.3,184.99,91
+P0036,Sugar1Kgeco,Grocery,778.88,898.84,34
+P0037,Tea500Gclassic,Grocery,623.09,833.66,54
+P0074,Doorlockplus,Hardware,782.25,1146.67,41
+P0095,Facewashpremium,Personal Care,796.35,1160.87,-67
+P0068,Screwdriverseteco,Hardware,151.96,184.51,-79
+P0081,Soappackclassic,Personal Care,79.73,107.99,84
+P0069,Pvcpipeclassic,Hardware,247.33,364.35,76
+P0047,Ballpenpackpremium,Stationery,238.32,294.16,92
+P0060,Markerseteco,Stationery,91.65,113.03,82
+P0097,Hairoilclassic,Personal Care,,875.85,87
+P0059,Markersetpremium,Stationery,229.18,336.18,62
+P0071,Pvcpipepremium,Hardware,,111.0,-21
+P0053,Staplerclassic,Stationery,838.15,1185.43,45
+P0019,Earphonespremium,Electronics,583.05,744.96,67
+P0096,Facewasheco,Personal Care,277.94,362.26,89
+P0065,Screwdriversetclassic,Hardware,436.31,613.09,32
+P0100,Hairoileco,Personal Care,260.09,380.1,90
+P0055,Staplerpremium,Stationery,411.15,547.3,35
+P0029,Sunfloweroil1Lclassic,Grocery,498.91,704.19,74
+P0094,Facewashplus,Personal Care,470.12,562.43,64
+P0050,A4Paperreamplus,Stationery,696.28,832.01,80
+P0038,Tea500Gplus,Grocery,698.68,886.67,57
+P0049,A4Paperreamclassic,Stationery,739.94,1104.21,88
+P0034,Sugar1Kgplus,Grocery,548.88,705.13,96
+P0044,Notebookeco,Stationery,859.54,1265.98,20
+P0008,Usbcableeco,Electronics,734.2,846.0,40
+P0063,Hammerpremium,Hardware,732.52,891.22,32
+P0092,Toothpasteeco,Personal Care,38.1,52.1,92
+P0030,Sunfloweroil1Lplus,Grocery,811.11,1046.16,48
+P0070,Pvcpipeplus,Hardware,732.98,1062.52,32
+P0052,A4Paperreameco,Stationery,789.02,1024.23,47
+P0002,Ledbulbplus,Electronics,243.06,291.39,33
+P0061,Hammerclassic,Hardware,216.39,258.87,93
+P0064,Hammereco,Hardware,603.31,768.62,72
+P0003,Ledbulbpremium,Electronics,618.73,904.75,31
+P0067,Screwdriversetpremium,Hardware,246.33,299.68,77
+P0023,Basmatirice5Kgpremium,Grocery,221.07,279.32,27
+P0082,Soappackplus,Personal Care,829.87,1108.62,27
+P0027,Toordal1Kgpremium,Grocery,374.2,550.11,78
+P0015,Extensionboardpremium,Electronics,568.11,824.67,93
+P0040,Tea500Geco,Grocery,875.54,1240.37,84
+P0045,Ballpenpackclassic,Stationery,551.08,727.98,34
+P0021,Basmatirice5Kgclassic,Grocery,559.94,677.47,51
+P0039,Tea500Gpremium,Grocery,408.25,534.32,53
+P0099,Hairoilpremium,Personal Care,840.63,997.2,37
+P0011,Powerbankpremium,Electronics,110.69,131.04,64
+P0042,Notebookplus,Stationery,762.25,1012.03,45
+P0075,Doorlockpremium,Hardware,359.71,537.72,53
+P0020,Earphoneseco,Electronics,339.09,469.49,29
+P0022,Basmatirice5Kgplus,Grocery,172.16,220.85,91
+P0001,Ledbulbclassic,Electronics,586.3,679.38,55
+P0073,Doorlockclassic,Hardware,174.69,230.59,47
+P0057,Markersetclassic,Stationery,541.83,666.74,48
+P0004,Ledbulbeco,Electronics,543.73,631.34,31
+P0025,Toordal1Kgclassic,Grocery,379.01,444.64,92
